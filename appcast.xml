@@ -4,21 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.2</title>
-            <pubDate>Sun, 13 Dec 2026 21:22:16 +0900</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <title>0.6.3</title>
+            <pubDate>Sun, 13 Dec 2026 22:56:59 +0900</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.2 (10)
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.3 (11)
 
-• 이제 GitHub 로그인이나 업데이트용 토큰 등록 없이 새 버전을 확인하고 설치할 수 있습니다.
-• 기존 작업 공간, Shelf와 설정을 같은 위치에서 계속 사용합니다. 기존 Mac의 키체인 항목은 변경하지 않습니다.
-• 업데이트 피드와 설치 파일의 전자 서명 검증을 유지합니다. 자동 확인을 켜도 설치와 재실행은 직접 선택합니다.
+• 폴더명과 탭을 하나의 패널 헤더로 통합했습니다. 홈 버튼은 왼쪽에 고정되고 탭을 추가해도 목록 높이가 유지됩니다.
+• 상단 도구 막대의 경로에서 활성 패널의 상위 폴더로 이동하거나 파일을 놓을 수 있습니다.
+• 패널 돋보기에서 하위 포함과 현재 목록을 선택하고 검색어를 그대로 유지할 수 있습니다.
+• 즐겨찾기에 폴더를 직접 끌어 놓고 순서를 조정할 수 있습니다.
+• 접근 가능한 iCloud Drive, Dropbox, Google Drive, OneDrive, Box 저장소를 자동으로 찾습니다.
+• 도구 막대에 배치한 Activity와 검색 결과 전환 항목이 사라지지 않도록 수정했습니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.2/R-Files-0.6.2-10.zip" length="4878924" type="application/octet-stream" sparkle:edSignature="hrZLOMJT11ZjAeJfiMZfBLgaIZhBMHj2Vj+EspAdmLGEJowJOsuSRzAI+mY0H2ysfRQicCV8C2+4e870PwLYDw=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.3/R-Files-0.6.3-11.zip" length="4931273" type="application/octet-stream" sparkle:edSignature="Z1YLppjwvLTU3g7fOONBfhGt1srFLJqPSqrw3znHw3lVTv8qsdMCuw9wmNDkUo2B6JB6amg4yWaqsg+cPWriBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: DulwqgHfixaft9Ne1Vx0dfHsKIc/wI5dJBEDzSrAhggOo3iD6EQEhvAuX8PxEQO8m4ab4Qho+pd34xkuGEqICw==
-length: 1582
+edSignature: K6MFEELM5Gnw6Rujghv5TwyjdVSf9QYcSXVUxh6zxQG8KD1BZAilvmY9ApfWhcH+m3/pNIEWCJxx2zm/FxaEAw==
+length: 1881
 -->
