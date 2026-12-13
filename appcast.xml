@@ -1,0 +1,24 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>R-Files</title>
+        <item>
+            <title>0.6.2</title>
+            <pubDate>Sun, 13 Dec 2026 21:22:16 +0900</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.2 (10)
+
+• 이제 GitHub 로그인이나 업데이트용 토큰 등록 없이 새 버전을 확인하고 설치할 수 있습니다.
+• 기존 작업 공간, Shelf와 설정을 같은 위치에서 계속 사용합니다. 기존 Mac의 키체인 항목은 변경하지 않습니다.
+• 업데이트 피드와 설치 파일의 전자 서명 검증을 유지합니다. 자동 확인을 켜도 설치와 재실행은 직접 선택합니다.
+]]></description>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.2/R-Files-0.6.2-10.zip" length="4878924" type="application/octet-stream" sparkle:edSignature="hrZLOMJT11ZjAeJfiMZfBLgaIZhBMHj2Vj+EspAdmLGEJowJOsuSRzAI+mY0H2ysfRQicCV8C2+4e870PwLYDw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: DulwqgHfixaft9Ne1Vx0dfHsKIc/wI5dJBEDzSrAhggOo3iD6EQEhvAuX8PxEQO8m4ab4Qho+pd34xkuGEqICw==
+length: 1582
+-->
