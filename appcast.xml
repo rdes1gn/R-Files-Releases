@@ -4,25 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.7</title>
-            <pubDate>Mon, 14 Dec 2026 15:21:18 +0900</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.6.7</sparkle:shortVersionString>
+            <title>0.6.8</title>
+            <pubDate>Mon, 14 Dec 2026 19:13:24 +0900</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.6.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.7 (15)
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.8 (16)
 
-• 작업 공간별 미리보기 너비를 자동·고정·통일로 설정하세요. 구분선을 끌 때 Option을 누르면 맞춤이 해제됩니다.
-• 미리보기 헤더에서 PDF 페이지 수와 이미지 픽셀 크기를 확인할 수 있습니다.
-• 탭 줄 높이를 Shelf에 맞추고 상단 경로에 여백을 더했습니다. 기본 폴더를 잠그면 홈에 자물쇠 배지가 표시됩니다.
-• 탭 복제, 다른 탭 모두 닫기, 패널별 탭 구성 잠금을 지원합니다.
-• 폴더를 다른 패널에서 열고 파일과 폴더를 목록 상단에 고정할 수 있습니다.
-• 도구 막대의 전체 기본 폴더로 복귀는 비활성 탭도 포함합니다.
-• Dropbox 온라인 전용 파일은 우클릭으로 다운로드할 수 있습니다. 오프라인 유지는 Finder에서 지정하세요.
+• 위치에 휴지통을 추가했습니다. 일반 패널에서 파일이나 폴더를 끌어 놓고 이동을 확인하세요. 클릭하면 Finder에서 원래 위치로 되돌릴 수 있습니다. Finder 자동화 권한이 필요할 수 있습니다.
+• 휴지통 이동 직후 시스템이 상태 변경 시각을 갱신하면 실행 취소가 실패하던 문제를 수정했습니다. 같은 이름의 항목은 덮어쓰지 않습니다.
+• Mail 첨부파일을 복사할 때 임시 파일의 메타데이터 변경으로 전송이 중단되는 문제를 개선했습니다. 여러 개를 선택해도 Mail에서 하나만 전달하는 경우가 있으니 수신 개수를 확인하세요.
+• 확인창과 Activity에서 파일명과 오류 원인을 간결하게 표시합니다.
+• Dropbox와 OneDrive의 사이드바 기호와 위치 아이콘 크기를 조정했습니다. Safari 웹앱 등록 호환성도 개선했습니다.
+• 작업 공간을 전환하거나 재설정해도 창의 크기와 위치를 유지합니다.
+• 스크롤바를 얇게 표시하고 패널마다 가장 최근에 추가된 신규 파일의 점을 조금 더 크게 표시합니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.7/R-Files-0.6.7-15.zip" length="5200864" type="application/octet-stream" sparkle:edSignature="XIRBozvQHjC7sf1tmCpe5u7LzfAGl6KRRI3g0RZAIrKCxgcpuGD7LTyjSwXS9cDmj2iq2WMg4KCGlS/ts2OBDw=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.8/R-Files-0.6.8-16.zip" length="5246905" type="application/octet-stream" sparkle:edSignature="BOVBZZ0R8TeS+lWrfRtI9kj79yX30wGo/9vg1EcXCvgC+bDlCbKUZ5TTgWgUHE219NWo8pBgGSrAZt036kCPDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uqb1ouls4QbTkzwvIttJTZV6JiAPaCslEAwTs8kuKWW82mHimxwYURK0QWgjQq5s2M72S0F9z6fKAo6r7yMICQ==
-length: 1994
+edSignature: qhtEyS6H5Y3TbvJVp+tX+GnjqMzJHD0JLcifx/KJmvz2e7lPqdGfmstjeoLDLa4CPJDNAE7D8/DzVExIpJhLCA==
+length: 2331
 -->
