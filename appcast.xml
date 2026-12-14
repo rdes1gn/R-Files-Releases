@@ -4,23 +4,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.4</title>
-            <pubDate>Mon, 14 Dec 2026 10:04:12 +0900</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
+            <title>0.6.5</title>
+            <pubDate>Mon, 14 Dec 2026 11:23:24 +0900</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.6.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.4 (12)
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.5 (13)
 
-• 기본 폴더와 잠금을 탭마다 설정할 수 있습니다. 기존 패널의 설정은 그 안의 각 탭이 이어받습니다.
-• 클라우드와 연결된 드라이브를 사이드바의 위치에 모았습니다. 서버에 연결(⌘K)에서 SMB 주소를 입력하고 Finder에서 인증할 수 있습니다.
-• 사용자 지정 그룹의 제목을 끌어 위치를 옮길 수 있습니다. 바로가기의 아이콘과 글자를 기본 항목에 맞춰 정렬했습니다.
-• Shelf 헤더에 얇은 구분선을 추가하고 Large 행 높이를 25pt로 조정했습니다.
-• 색상 태그가 있는 로컬 폴더는 지원되는 경우 macOS가 제공하는 색상 아이콘을 표시합니다.
+• 선택된 파일이나 폴더의 이름을 천천히 다시 클릭하면 편집할 수 있습니다.
+• 다음으로 열기에서 기본 앱을 먼저 표시하고 중복 및 개발용 앱을 줄였습니다.
+• 일반 패널과 검색 결과에서도 우측 미리보기를 펼칠 수 있습니다. 표시 여부와 너비는 패널별로 저장됩니다.
+• 목록에서 로컬 이미지의 작은 미리보기를 표시합니다. 패널 메뉴에서 끌 수 있습니다.
+• Shelf의 PDF 첫 페이지와 이미지 미리보기를 개선하고 추가일과 등록일을 분리했습니다.
+• 외부 저장 후 파일 식별 정보가 달라지면 기존 경로의 후보를 확인하고 연결할 수 있습니다.
+• 지원되는 Dropbox 폴더의 태그 색상을 반영하고 단일 클라우드 계정의 표시 이름을 간결하게 정리했습니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.4/R-Files-0.6.4-12.zip" length="5013623" type="application/octet-stream" sparkle:edSignature="7PgYBmCyDiTZsNjTnnlq3y+mb+E8zLpVpxbcuMRh6yDirkRJZLcB+ZWcLAwMOXlYMHytY/xIl1ZN5NAQ40MKBQ=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.5/R-Files-0.6.5-13.zip" length="5078186" type="application/octet-stream" sparkle:edSignature="ctPoODzUZ/XiEej12WkpGlEuIxnqsWI5UD9A2M1WYe8jRurAcqpI0PftsFD17pJiip9raY3CIJLqlw+2IYnOAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: db5qtCfqQHk7fcvAsH19XJiC214ri6bOcwI0UI6AhoWnj2smEeiZDl/rKYO/M0IN7dRz+c3DJ2MbwLlUs2ngAg==
-length: 1865
+edSignature: Cdpacs29gjcNkeJjKqCoUZiIEm8sOHKuhKGhBwvMbzv55JwIk78UiEJXhmM+X8i1rHKhC14u/66ejLSlI7hFCA==
+length: 2023
 -->
