@@ -4,25 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.5</title>
-            <pubDate>Mon, 14 Dec 2026 11:23:24 +0900</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.6.5</sparkle:shortVersionString>
+            <title>0.6.6</title>
+            <pubDate>Mon, 14 Dec 2026 14:09:54 +0900</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.6.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.5 (13)
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.6 (14)
 
-• 선택된 파일이나 폴더의 이름을 천천히 다시 클릭하면 편집할 수 있습니다.
-• 다음으로 열기에서 기본 앱을 먼저 표시하고 중복 및 개발용 앱을 줄였습니다.
-• 일반 패널과 검색 결과에서도 우측 미리보기를 펼칠 수 있습니다. 표시 여부와 너비는 패널별로 저장됩니다.
-• 목록에서 로컬 이미지의 작은 미리보기를 표시합니다. 패널 메뉴에서 끌 수 있습니다.
-• Shelf의 PDF 첫 페이지와 이미지 미리보기를 개선하고 추가일과 등록일을 분리했습니다.
-• 외부 저장 후 파일 식별 정보가 달라지면 기존 경로의 후보를 확인하고 연결할 수 있습니다.
-• 지원되는 Dropbox 폴더의 태그 색상을 반영하고 단일 클라우드 계정의 표시 이름을 간결하게 정리했습니다.
+• 같은 패널에서 탭을 끌어 순서를 바꿀 수 있습니다.
+• 분할선을 끌면 인접한 경계에 맞춰집니다. Option 키를 누르면 자유롭게 조절할 수 있습니다.
+• 일반 패널과 Shelf에서 PDF 첫 페이지를 직접 렌더링합니다. 폴더나 미리볼 내용이 없는 항목은 오른쪽 영역을 비웁니다.
+• Shelf에서 원본 하나를 선택하면 도구 막대에서 원본 폴더로 이동할 수 있습니다. 원본 폴더 열에는 파일명을 제외한 경로가 표시됩니다.
+• 빈 폴더의 안내 문구를 없애고 접근 오류 안내는 유지했습니다.
+• 일반 패널에 외부 앱의 File Promise를 놓아 파일을 받을 수 있습니다. 웹하드처럼 완료 신호가 없는 경우 보낸 앱에서 다운로드 성공을 확인한 뒤 Activity에서 수신 파일의 개수·이름·크기를 대조하고 가져오세요.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.5/R-Files-0.6.5-13.zip" length="5078186" type="application/octet-stream" sparkle:edSignature="ctPoODzUZ/XiEej12WkpGlEuIxnqsWI5UD9A2M1WYe8jRurAcqpI0PftsFD17pJiip9raY3CIJLqlw+2IYnOAA=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.6/R-Files-0.6.6-14.zip" length="5126288" type="application/octet-stream" sparkle:edSignature="fT/gZVZ1J2qv/F2dEQQFf32sQe/aqIVZZEJ3qXTwJ0abh0fLUGXG9xN2KYTx7RiwlK9oUE8D2Qe65047VLD4Aw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Cdpacs29gjcNkeJjKqCoUZiIEm8sOHKuhKGhBwvMbzv55JwIk78UiEJXhmM+X8i1rHKhC14u/66ejLSlI7hFCA==
-length: 2023
+edSignature: L2qZQTStpXehk+pdRVGIGqOiTOMwhSsdk8d0JQBDa+SGi4GT7F0tj2eKCR+0ZOOnGDERIDcaaSn9N7p1ZxfiBw==
+length: 2067
 -->
