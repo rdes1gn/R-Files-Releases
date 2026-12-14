@@ -4,24 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.3</title>
-            <pubDate>Sun, 13 Dec 2026 22:56:59 +0900</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+            <title>0.6.4</title>
+            <pubDate>Mon, 14 Dec 2026 10:04:12 +0900</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.3 (11)
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.4 (12)
 
-• 폴더명과 탭을 하나의 패널 헤더로 통합했습니다. 홈 버튼은 왼쪽에 고정되고 탭을 추가해도 목록 높이가 유지됩니다.
-• 상단 도구 막대의 경로에서 활성 패널의 상위 폴더로 이동하거나 파일을 놓을 수 있습니다.
-• 패널 돋보기에서 하위 포함과 현재 목록을 선택하고 검색어를 그대로 유지할 수 있습니다.
-• 즐겨찾기에 폴더를 직접 끌어 놓고 순서를 조정할 수 있습니다.
-• 접근 가능한 iCloud Drive, Dropbox, Google Drive, OneDrive, Box 저장소를 자동으로 찾습니다.
-• 도구 막대에 배치한 Activity와 검색 결과 전환 항목이 사라지지 않도록 수정했습니다.
+• 기본 폴더와 잠금을 탭마다 설정할 수 있습니다. 기존 패널의 설정은 그 안의 각 탭이 이어받습니다.
+• 클라우드와 연결된 드라이브를 사이드바의 위치에 모았습니다. 서버에 연결(⌘K)에서 SMB 주소를 입력하고 Finder에서 인증할 수 있습니다.
+• 사용자 지정 그룹의 제목을 끌어 위치를 옮길 수 있습니다. 바로가기의 아이콘과 글자를 기본 항목에 맞춰 정렬했습니다.
+• Shelf 헤더에 얇은 구분선을 추가하고 Large 행 높이를 25pt로 조정했습니다.
+• 색상 태그가 있는 로컬 폴더는 지원되는 경우 macOS가 제공하는 색상 아이콘을 표시합니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.3/R-Files-0.6.3-11.zip" length="4931273" type="application/octet-stream" sparkle:edSignature="Z1YLppjwvLTU3g7fOONBfhGt1srFLJqPSqrw3znHw3lVTv8qsdMCuw9wmNDkUo2B6JB6amg4yWaqsg+cPWriBQ=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.4/R-Files-0.6.4-12.zip" length="5013623" type="application/octet-stream" sparkle:edSignature="7PgYBmCyDiTZsNjTnnlq3y+mb+E8zLpVpxbcuMRh6yDirkRJZLcB+ZWcLAwMOXlYMHytY/xIl1ZN5NAQ40MKBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: K6MFEELM5Gnw6Rujghv5TwyjdVSf9QYcSXVUxh6zxQG8KD1BZAilvmY9ApfWhcH+m3/pNIEWCJxx2zm/FxaEAw==
-length: 1881
+edSignature: db5qtCfqQHk7fcvAsH19XJiC214ri6bOcwI0UI6AhoWnj2smEeiZDl/rKYO/M0IN7dRz+c3DJ2MbwLlUs2ngAg==
+length: 1865
 -->
