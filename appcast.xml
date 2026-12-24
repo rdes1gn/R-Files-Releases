@@ -4,20 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.12</title>
-            <pubDate>Tue, 15 Dec 2026 14:11:37 +0900</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>0.6.12</sparkle:shortVersionString>
+            <title>0.6.13</title>
+            <pubDate>Thu, 24 Dec 2026 22:32:59 +0900</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>0.6.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.12
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.13
 
-• 우클릭 메뉴의 태그 색상 원 7개를 같은 간격으로 정렬하고 좌우 여백을 맞췄습니다.
-• 일반 패널과 Shelf의 미리보기 배경에 목록의 교차 행 배경 설정이 바로 적용됩니다.
+• 일반 목록이 뜬 뒤 활성 탭의 검색을 미리 준비합니다. 하위 폴더가 많은 위치에서 반복 검색 대기 시간을 줄였습니다.
+• 파일을 끌어 일반 패널의 폴더 위에 잠시 머물면 폴더가 열립니다. 하위 폴더로 계속 들어가 원하는 위치에 놓거나 Esc로 취소하세요.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.12/R-Files-0.6.12-20.zip" length="5377433" type="application/octet-stream" sparkle:edSignature="BhhgsVC78t0twzX/0VIWPpJCqv8t6XI7LPkEIG8DofKttBYlMPWiJ+8o+wcm5n90PS3Ol1qhr6hwoXlFINvMAg=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.13/R-Files-0.6.13-21.zip" length="5414886" type="application/octet-stream" sparkle:edSignature="91zmyqqKlxtibrPo5Yu4D7dGiHHr7efVmgUXVNQlAQYVOOf5zm+S/5HssGmaGiFAq1VXWRs+S/j3S3Hrwg1KDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BW6zfu+rSroEnSkDNK+3j5at+lXEn5O5g57ATFEXMgk8XZ2VRCx0UczBa4huwY1GhuyC7cK2vynX/IzC6K2UCQ==
-length: 1382
+edSignature: TaD00zqnRDHGRCOkybAdl0v3+Ec/iWwiIWUvKQSSsToVVN+LUF+yFhElEV9AqWEjoJI6I8XWx5QQCcOHdcfSCA==
+length: 1493
 -->
