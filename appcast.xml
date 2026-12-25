@@ -4,20 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.13</title>
-            <pubDate>Thu, 24 Dec 2026 22:32:59 +0900</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>0.6.13</sparkle:shortVersionString>
+            <title>0.6.14</title>
+            <pubDate>Sat, 26 Dec 2026 03:04:34 +0900</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.6.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.13
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.14
 
-• 일반 목록이 뜬 뒤 활성 탭의 검색을 미리 준비합니다. 하위 폴더가 많은 위치에서 반복 검색 대기 시간을 줄였습니다.
-• 파일을 끌어 일반 패널의 폴더 위에 잠시 머물면 폴더가 열립니다. 하위 폴더로 계속 들어가 원하는 위치에 놓거나 Esc로 취소하세요.
+• Dropbox 최상위 폴더에서 오더번호나 파일명을 반복 검색할 때 대기 시간을 줄였습니다.
+• 최상위 폴더를 열어 둔 상태에서 다른 패널에 하위 폴더를 추가하거나 닫을 때 기존 검색 색인과 변경 감시를 이어갑니다.
+• 처음 검색하거나 앱을 재실행한 뒤에는 정확한 결과를 위해 원본을 다시 대조합니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.13/R-Files-0.6.13-21.zip" length="5414886" type="application/octet-stream" sparkle:edSignature="91zmyqqKlxtibrPo5Yu4D7dGiHHr7efVmgUXVNQlAQYVOOf5zm+S/5HssGmaGiFAq1VXWRs+S/j3S3Hrwg1KDA=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.14/R-Files-0.6.14-22.zip" length="5420382" type="application/octet-stream" sparkle:edSignature="5CrTUB2z/CBIpMYWb2/hUsenfN94lOz2qeZR+f3REZDm3mMfVgBsroVj3MKo7e5J0qEH2fKf7g9Z7sorrbqVDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TaD00zqnRDHGRCOkybAdl0v3+Ec/iWwiIWUvKQSSsToVVN+LUF+yFhElEV9AqWEjoJI6I8XWx5QQCcOHdcfSCA==
-length: 1493
+edSignature: geLKjtjQJy/WQZfyWqTvXk8jBQMzuJEr+mLOyTeXCYogxG4tYwZ0gIOypTpSRBMK8BWd64tMvXqH8XNzQ8t5BQ==
+length: 1554
 -->
