@@ -4,21 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.14</title>
-            <pubDate>Sat, 26 Dec 2026 03:04:34 +0900</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>0.6.14</sparkle:shortVersionString>
+            <title>0.6.15</title>
+            <pubDate>Sat, 26 Dec 2026 04:05:53 +0900</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.6.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.14
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.15
 
-• Dropbox 최상위 폴더에서 오더번호나 파일명을 반복 검색할 때 대기 시간을 줄였습니다.
-• 최상위 폴더를 열어 둔 상태에서 다른 패널에 하위 폴더를 추가하거나 닫을 때 기존 검색 색인과 변경 감시를 이어갑니다.
-• 처음 검색하거나 앱을 재실행한 뒤에는 정확한 결과를 위해 원본을 다시 대조합니다.
+• 활성 탭에 연결된 Dropbox 최상위 폴더를 열어 두면 검색어를 입력하기 전부터 검색 인덱스를 준비합니다.
+• 폴더 속성이 자주 바뀔 때 하위 폴더를 반복해서 훑는 작업을 줄여 첫 검색 결과가 오래 지연되는 문제를 수정했습니다.
+• 검색 패널과 설정에서 인덱스 구축·대조·갱신 상태와 실제 확인한 항목 수를 볼 수 있습니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.14/R-Files-0.6.14-22.zip" length="5420382" type="application/octet-stream" sparkle:edSignature="5CrTUB2z/CBIpMYWb2/hUsenfN94lOz2qeZR+f3REZDm3mMfVgBsroVj3MKo7e5J0qEH2fKf7g9Z7sorrbqVDA=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.15/R-Files-0.6.15-23.zip" length="5424368" type="application/octet-stream" sparkle:edSignature="DWAmtaTKsV4KJrrA1BYHfNvrxnqbs7uwAtNdrv0i4FkUaa4z1k4wq961hFolBqE64q0ppo4JhFOWrv1l+KR0Bw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: geLKjtjQJy/WQZfyWqTvXk8jBQMzuJEr+mLOyTeXCYogxG4tYwZ0gIOypTpSRBMK8BWd64tMvXqH8XNzQ8t5BQ==
-length: 1554
+edSignature: YQSiUBxSWj+vfUMeoOB2neCn9zDHWQxS9VWwC+447Qr//PMpl+WLHeKEZRqqoFV2nv0M/cY7QauL1uCQIuAkDg==
+length: 1587
 -->
