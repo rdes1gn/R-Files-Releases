@@ -4,21 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>R-Files</title>
         <item>
-            <title>0.6.15</title>
-            <pubDate>Sat, 26 Dec 2026 04:05:53 +0900</pubDate>
-            <sparkle:version>23</sparkle:version>
-            <sparkle:shortVersionString>0.6.15</sparkle:shortVersionString>
+            <title>0.7.0</title>
+            <pubDate>Sun, 27 Dec 2026 00:17:20 +0900</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[R-Files 0.6.15
+            <description sparkle:format="plain-text"><![CDATA[R-Files 0.7.0
 
-• 활성 탭에 연결된 Dropbox 최상위 폴더를 열어 두면 검색어를 입력하기 전부터 검색 인덱스를 준비합니다.
-• 폴더 속성이 자주 바뀔 때 하위 폴더를 반복해서 훑는 작업을 줄여 첫 검색 결과가 오래 지연되는 문제를 수정했습니다.
-• 검색 패널과 설정에서 인덱스 구축·대조·갱신 상태와 실제 확인한 항목 수를 볼 수 있습니다.
+• 검색창 오른쪽에서 이름, 항목 종류, 여러 확장자, 날짜, 용량과 Finder 태그를 조합하세요. 검색어 없이 조건만 적용하거나 원본 폴더별로 결과를 묶을 수 있습니다.
+• 자주 쓰는 조건과 검색 위치를 스마트 폴더로 저장하세요. 사이드바에서 열면 기존 패널의 탭에서 결과를 확인할 수 있습니다.
+• Shelf마다 색상, 아이콘, 리스트·카드 보기와 크기를 선택할 수 있습니다. 확인 표시와 참조 잠금을 추가했습니다.
+• 묶음 손잡이로 전체 파일을 전달하거나 새 폴더에 복사하고 ZIP으로 압축할 수 있습니다.
+• Floating Shelf를 열어 다른 앱에서도 파일을 활용하세요. 위치와 크기를 기억하며 화면 가장자리 접기와 전역 단축키를 지원합니다.
+• 자정이나 시각 변경 시 파일 목록을 갱신하는 과정에서 앱이 종료될 수 있는 문제를 수정했습니다.
 ]]></description>
-            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.6.15/R-Files-0.6.15-23.zip" length="5424368" type="application/octet-stream" sparkle:edSignature="DWAmtaTKsV4KJrrA1BYHfNvrxnqbs7uwAtNdrv0i4FkUaa4z1k4wq961hFolBqE64q0ppo4JhFOWrv1l+KR0Bw=="></enclosure>
+            <enclosure url="https://github.com/rdes1gn/R-Files-Releases/releases/download/v0.7.0/R-Files-0.7.0-25.zip" length="5826331" type="application/octet-stream" sparkle:edSignature="pue0zi0xe9qA3GecK92KDdt3Psz7lLmPJo2tB/dK8CTF48G2l2/7VzX0I+I16sxCSDShpUb1YhM/LAEu3LYQDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YQSiUBxSWj+vfUMeoOB2neCn9zDHWQxS9VWwC+447Qr//PMpl+WLHeKEZRqqoFV2nv0M/cY7QauL1uCQIuAkDg==
-length: 1587
+edSignature: AqAT3G09xMXyXfLgOprOWtsUrPy0kvkmHauUkWt8uq1OqM1flyfhFwauWYbhNapZGgjhJe3ogcCVdwn0xLHADg==
+length: 2128
 -->
